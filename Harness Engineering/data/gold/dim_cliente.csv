@@ -1,0 +1,41 @@
+cliente_id,nome,cpf,email,telefone,segmento,status,data_entrada
+C001,Karen Santos,9e448976b853,8f939d3db7f6,019b7a76aff3,Private,Ativo,2023-08-12
+C002,Iris Rodrigues,475140707ef1,976eee39f148,2ca8559ae638,Private,Ativo,2024-03-08
+C003,Elena Oliveira,db791c5a44a6,01d2935cc524,c72e53b088fe,Private,Inativo,2024-04-15
+C004,Bruno Costa,41a1b0080870,7ca098d39c4d,73bd1e187731,Alta Renda,Ativo,2023-08-27
+C005,Gabriela Lima,d804f467d0bd,66751b202e53,8c4f3b5a669b,Varejo,Inativo,2023-06-25
+C006,Lucas Souza,169d9dbb3a89,66751b202e53,ec59b85f59ae,Alta Renda,Inativo,2023-10-02
+C007,Diego Rodrigues,a1356b87b280,210185a58c4c,732fa8532283,Varejo,Inativo,2023-09-27
+C008,Joao Costa,dbad2d9e551f,c7de2b613fc2,58051f6f0ca4,Private,Ativo,2023-06-06
+C009,Carla Costa,204d72191212,9bb5ba281f68,baf715cab3ee,Varejo,Ativo,2023-12-15
+C010,Elena Costa,43815f0c317e,9d9e3572ba4f,bc6367ca1d5c,Alta Renda,Inativo,2024-06-03
+C011,Diego Oliveira,0f3dae9a1e88,08fecb47ce6b,d59aa490696c,Alta Renda,Ativo,2023-03-01
+C012,Olivia Rodrigues,7e70159bddf4,1be5baff8a09,13762fa40abe,Private,Inativo,2023-06-19
+C013,Iris Rodrigues,d7ef5f02a2c7,aecd6e6dea5f,25a60dd07742,Private,Ativo,2023-01-22
+C014,Iris Souza,f38150a6db4b,365062453d1d,61f67dfdbd70,Private,Inativo,2023-09-01
+C015,Karen Almeida,3c9f775022a6,98314a37d6a3,2a2e86654174,Private,Ativo,2024-03-17
+C016,Gabriela Costa,7630b493a8c8,b69a1b57b2a0,b6291167a93e,Varejo,Inativo,2024-04-04
+C017,Gabriela Oliveira,9b71cd75e222,8b3d9d0610c5,8393896cd0ee,Private,Ativo,2023-06-20
+C018,Hugo Almeida,bb41193fce74,208f5ec11544,,Varejo,Inativo,2024-05-13
+C019,Diego Lima,baea7afac3b7,f977607dde14,51808818f54a,Private,Inativo,2023-03-24
+C020,Bruno Rodrigues,417c757980a4,60bfbc663dc5,7d7d3114ac81,Alta Renda,Ativo,2023-11-18
+C021,Elena Costa,502d38178bf1,a25224603ad9,a0f98f45eac1,Varejo,Ativo,2024-06-02
+C022,Carla Pereira,b1c86010ed47,c5154ddd1eed,66bd0bdc319a,Varejo,Inativo,2024-06-25
+C023,Karen Nascimento,752b14a5c9c8,955f51319b06,37fad6c13673,Varejo,Ativo,2023-12-18
+C024,Karen Lima,09109a372c1e,0099f9373aba,7d6f93516da7,Alta Renda,Ativo,2023-09-26
+C025,Lucas Almeida,13817cd0b18b,73be877fcdf5,d127708f3306,Varejo,Inativo,2023-06-01
+C026,Carla Silva,5ed2fc6cc509,6679020f8bab,,Varejo,Inativo,2023-06-08
+C027,Nicolas Oliveira,934032dce314,44b1fbcfe3d8,efe2e12db477,Varejo,Inativo,2023-04-21
+C028,Nicolas Silva,7300283a663d,dfbc80708c32,89f9a116b1ce,Private,Inativo,2023-07-17
+C029,Felipe Lima,a6a76ad6a068,cf8bd6840452,63b23ce768f8,Private,Ativo,2023-07-02
+C030,Elena Silva,b160d4c2e017,47119e3979d4,,Varejo,Ativo,2023-09-18
+C031,Lucas Costa,8adfda3f00cf,4adeae28255b,c48767cba19d,Alta Renda,Inativo,2023-11-13
+C032,Gabriela Pereira,ac6390165e73,6e861442c9fb,,Varejo,Ativo,2023-11-08
+C033,Diego Costa,f59bd7d28e56,67ecdfa96e8c,,Varejo,Inativo,2023-03-28
+C034,Iris Rodrigues,ceedbdf3a898,825ed53a15f7,dd9977ab9853,Private,Ativo,2024-05-01
+C035,Nicolas Santos,e17c642d5d84,a07403f82b90,ba539389b67d,Private,Ativo,2024-03-11
+C036,Carla Nascimento,1f8885cbee6c,0a9b56d40db8,b754f9cb195c,Private,Inativo,2024-05-31
+C037,Nicolas Nascimento,c3c436f1904c,ace83cd511aa,63d47a035a88,Alta Renda,Inativo,2023-03-21
+C038,Elena Souza,61f85b354c70,3630ad0fb3a7,,Varejo,Inativo,2023-08-08
+C039,Gabriela Costa,d87b74ad1b28,0c596be85af2,cb6ff76bd8c6,Varejo,Inativo,2024-05-03
+C040,Felipe Lima,75434485b00f,5e536e48808c,a5287453555b,Private,Inativo,2023-01-30
